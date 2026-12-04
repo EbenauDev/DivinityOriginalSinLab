@@ -47,6 +47,11 @@ namespace DivinityOriginalSin.WepApi.Dominio.Servicos
             return escolaExistente.Sucesso;
         }
 
+        public async Task<Resultado<IEnumerable<Escola>, Falha>> ObterTodasAsEscolas()
+        {
+            return await _escolaRepositorio.ObterTodasAsync();
+        }
+
         public async Task<Resultado<Escola, Falha>> RemoverEscolaAsync(int escolaId)
         {
             var escolaExistente = await _escolaRepositorio.ObterPorIdAsync(escolaId);

@@ -15,6 +15,16 @@ namespace DivinityOriginalSin.WepApi.Controllers
             _escolaServico = escolaServico;
         }
 
+        [HttpGet("ListarTodas")]
+        public async Task<IActionResult> ListarTodas()
+        {
+            if (await _escolaServico.ObterTodasAsEscolas() is var resultado && resultado.EhFalha)
+            {
+                return BadRequest(resultado.Falha);
+            }
+            return Ok(resultado.Sucesso);
+        }
+
 
         [HttpPost("Cadastrar")]
         public async Task<IActionResult> CadastrarNovaEscola([FromBody] EscolaModel escola)
