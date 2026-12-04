@@ -1,0 +1,422 @@
+[
+  {
+    "Tipo": "Cura",
+    "Titulo": "Minor Healing Potion",
+    "Descricao": "Restaura 52 pontos de vitalidade instantaneamente.",
+    "Peso": 0.1,
+    "Valor": 120
+  },
+  {
+    "Tipo": "Cura",
+    "Titulo": "Medium Healing Potion",
+    "Descricao": "Restaura 98 pontos de vitalidade instantaneamente.",
+    "Peso": 0.1,
+    "Valor": 240
+  },
+  {
+    "Tipo": "Cura",
+    "Titulo": "Large Healing Potion",
+    "Descricao": "Restaura 157 pontos de vitalidade instantaneamente.",
+    "Peso": 0.1,
+    "Valor": 360
+  },
+  {
+    "Tipo": "Cura",
+    "Titulo": "Huge Healing Potion",
+    "Descricao": "Restaura 226 pontos de vitalidade instantaneamente.",
+    "Peso": 0.1,
+    "Valor": 480
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Air Resistance Potion",
+    "Descricao": "Aumenta a resistência a ar em 15% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Medium Air Resistance Potion",
+    "Descricao": "Aumenta a resistência a ar em 30% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Large Air Resistance Potion",
+    "Descricao": "Aumenta a resistência a ar em 50% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Earth Resistance Potion",
+    "Descricao": "Aumenta a resistência a terra em 15% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Medium Earth Resistance Potion",
+    "Descricao": "Aumenta a resistência a terra em 30% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Large Earth Resistance Potion",
+    "Descricao": "Aumenta a resistência a terra em 50% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Fire Resistance Potion",
+    "Descricao": "Aumenta a resistência a fogo em 15% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Medium Fire Resistance Potion",
+    "Descricao": "Aumenta a resistência a fogo em 30% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Large Fire Resistance Potion",
+    "Descricao": "Aumenta a resistência a fogo em 50% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Water Resistance Potion",
+    "Descricao": "Aumenta a resistência a água em 15% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Medium Water Resistance Potion",
+    "Descricao": "Aumenta a resistência a água em 30% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Large Water Resistance Potion",
+    "Descricao": "Aumenta a resistência a água em 50% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Poison Resistance Potion",
+    "Descricao": "Aumenta a resistência a veneno em 15% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Medium Poison Resistance Potion",
+    "Descricao": "Aumenta a resistência a veneno em 30% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Large Poison Resistance Potion",
+    "Descricao": "Aumenta a resistência a veneno em 50% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Minor Resist-All Potion",
+    "Descricao": "Aumenta as resistências a ar, terra, fogo, água e veneno em 20% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Medium Resist-All Potion",
+    "Descricao": "Aumenta as resistências a ar, terra, fogo, água e veneno em 40% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 720
+  },
+  {
+    "Tipo": "Resistência",
+    "Titulo": "Large Resist-All Potion",
+    "Descricao": "Aumenta as resistências a ar, terra, fogo, água e veneno em 70% por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 1080
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Minor Strength Potion",
+    "Descricao": "Aumenta Força em 1 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 450
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Medium Strength Potion",
+    "Descricao": "Aumenta Força em 2 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 900
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Large Strength Potion",
+    "Descricao": "Aumenta Força em 3 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 1350
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Minor Dexterity Potion",
+    "Descricao": "Aumenta Destreza em 1 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 450
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Medium Dexterity Potion",
+    "Descricao": "Aumenta Destreza em 2 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 900
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Large Dexterity Potion",
+    "Descricao": "Aumenta Destreza em 3 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 1350
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Minor Intelligence Potion",
+    "Descricao": "Aumenta Inteligência em 1 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 450
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Medium Intelligence Potion",
+    "Descricao": "Aumenta Inteligência em 2 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 900
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Large Intelligence Potion",
+    "Descricao": "Aumenta Inteligência em 3 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 1350
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Minor Constitution Potion",
+    "Descricao": "Aumenta Constituição em 1 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 450
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Medium Constitution Potion",
+    "Descricao": "Aumenta Constituição em 2 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 900
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Large Constitution Potion",
+    "Descricao": "Aumenta Constituição em 3 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 1350
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Minor Perception Potion",
+    "Descricao": "Aumenta Percepção em 1 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 450
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Medium Perception Potion",
+    "Descricao": "Aumenta Percepção em 2 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 900
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Large Perception Potion",
+    "Descricao": "Aumenta Percepção em 3 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 1350
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Minor Speed Potion",
+    "Descricao": "Aumenta Velocidade em 1 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 450
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Medium Speed Potion",
+    "Descricao": "Aumenta Velocidade em 2 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 900
+  },
+  {
+    "Tipo": "Atributo",
+    "Titulo": "Large Speed Potion",
+    "Descricao": "Aumenta Velocidade em 3 ponto(s) durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 1350
+  },
+  {
+    "Tipo": "Defesa",
+    "Titulo": "Magical Armour Potion",
+    "Descricao": "Aumenta a armadura em 32 pontos por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Defesa",
+    "Titulo": "Medium Magical Armour Potion",
+    "Descricao": "Aumenta a armadura em 84 pontos por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Defesa",
+    "Titulo": "Large Magical Armour Potion",
+    "Descricao": "Aumenta a armadura em 126 pontos por alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Utilidade",
+    "Titulo": "Invisibility Potion",
+    "Descricao": "Concede invisibilidade temporária ao personagem.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Utilidade",
+    "Titulo": "Medium Invisibility Potion",
+    "Descricao": "Concede invisibilidade temporária ao personagem.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Utilidade",
+    "Titulo": "Large Invisibility Potion",
+    "Descricao": "Concede invisibilidade temporária ao personagem.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Veneno",
+    "Titulo": "Poison Flask",
+    "Descricao": "Aplica veneno ao alvo com 100% de chance, por até 2 turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Veneno",
+    "Titulo": "Medium Poison Flask",
+    "Descricao": "Aplica veneno ao alvo com 100% de chance, por até 4 turnos.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Veneno",
+    "Titulo": "Large Poison Flask",
+    "Descricao": "Aplica veneno ao alvo com 100% de chance, por até 6 turnos.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Antídoto",
+    "Titulo": "Poison Antidote Potion",
+    "Descricao": "Remove o estado envenenado do personagem.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Utilidade",
+    "Titulo": "Telekinesis Potion",
+    "Descricao": "Aumenta a habilidade Telecinese em 1 ponto(s) temporariamente.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Utilidade",
+    "Titulo": "Medium Telekinesis Potion",
+    "Descricao": "Aumenta a habilidade Telecinese em 2 ponto(s) temporariamente.",
+    "Peso": 0.1,
+    "Valor": 180
+  },
+  {
+    "Tipo": "Utilidade",
+    "Titulo": "Large Telekinesis Potion",
+    "Descricao": "Aumenta a habilidade Telecinese em 3 ponto(s) temporariamente.",
+    "Peso": 0.1,
+    "Valor": 270
+  },
+  {
+    "Tipo": "Debuff",
+    "Titulo": "Debuff Strength Potion",
+    "Descricao": "Reduz Força do alvo em 2 pontos durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Debuff",
+    "Titulo": "Debuff Dexterity Potion",
+    "Descricao": "Reduz Destreza do alvo em 2 pontos durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Debuff",
+    "Titulo": "Debuff Intelligence Potion",
+    "Descricao": "Reduz Inteligência do alvo em 2 pontos durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Debuff",
+    "Titulo": "Debuff Constitution Potion",
+    "Descricao": "Reduz Constituição do alvo em 2 pontos durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Debuff",
+    "Titulo": "Debuff Speed Potion",
+    "Descricao": "Reduz Velocidade do alvo em 2 pontos durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Debuff",
+    "Titulo": "Debuff Perception Potion",
+    "Descricao": "Reduz Percepção do alvo em 2 pontos durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 68
+  },
+  {
+    "Tipo": "Debuff",
+    "Titulo": "Debuff All Potion",
+    "Descricao": "Reduz Força, Destreza, Inteligência, Constituição, Velocidade e Percepção em 1 ponto durante alguns turnos.",
+    "Peso": 0.1,
+    "Valor": 188
+  }
+]

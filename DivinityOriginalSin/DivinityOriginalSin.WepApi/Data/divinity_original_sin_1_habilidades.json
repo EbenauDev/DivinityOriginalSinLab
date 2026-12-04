@@ -1,0 +1,1026 @@
+[
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Avatar of Storms",
+    "Descrição": "Assume uma forma ligada ao ar, recebendo efeitos defensivos e resistência relacionados ao elemento.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Bitter Cold",
+    "Descrição": "Resfria o alvo, aplicando o estado Resfriado e facilitando efeitos de congelamento.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Blitz Bolt",
+    "Descrição": "Dispara um raio elétrico que causa dano e pode atordoar o alvo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Shocking Touch",
+    "Descrição": "Eletrocuta um inimigo próximo, com chance elevada de atordoá-lo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Teleportation",
+    "Descrição": "Move um personagem ou objeto para outro ponto do campo de batalha, podendo causar dano na queda.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Thunder Jump",
+    "Descrição": "Salta para uma área e libera energia elétrica, causando dano aos inimigos próximos.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Wind of Change",
+    "Descrição": "Remove determinados efeitos negativos do personagem.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Air Absorption Shield",
+    "Descrição": "Concede proteção contra dano de ar e efeitos elétricos.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Headvice",
+    "Descrição": "Causa dano mágico e pode cegar o inimigo.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Invisibility",
+    "Descrição": "Torna o conjurador invisível temporariamente; atacar ou conjurar pode encerrar o efeito.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Summon Air Elemental",
+    "Descrição": "Invoca um elemental do ar para lutar ao seu lado.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Tornado",
+    "Descrição": "Cria um tornado que remove superfícies e perigos do campo de batalha.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Chain Lightning",
+    "Descrição": "Dispara eletricidade que salta entre vários inimigos, causando dano e podendo atordoá-los.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Make Invisible",
+    "Descrição": "Concede invisibilidade a um aliado por tempo limitado.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Netherswap",
+    "Descrição": "Troca a posição de dois personagens no campo de batalha.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Aerotheurge",
+    "Titulo": "Storm",
+    "Descrição": "Invoca uma tempestade elétrica que atinge inimigos e pode atordoá-los.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Avatar of Poison",
+    "Descrição": "Assume uma forma venenosa, obtendo efeitos relacionados a veneno.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Bless",
+    "Descrição": "Abençoa um alvo, melhorando sua eficácia em combate.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Boulder Bash",
+    "Descrição": "Arremessa uma rocha contra uma área, causando dano e podendo derrubar inimigos.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Fortify",
+    "Descrição": "Concede armadura mágica/proteção ao alvo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Midnight Oil",
+    "Descrição": "Espalha óleo pelo terreno, dificultando o movimento e criando oportunidades para incêndios.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Summon Spider",
+    "Descrição": "Invoca uma aranha para auxiliar no combate.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Petrifying Touch",
+    "Descrição": "Petrifica um inimigo próximo, impedindo suas ações temporariamente.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Earth Absorption Shield",
+    "Descrição": "Concede proteção contra dano terrestre e veneno.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Blessed Earth",
+    "Descrição": "Abençoa aliados próximos, melhorando seu desempenho.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Magical Poison Dart",
+    "Descrição": "Dispara um projétil venenoso que causa dano e pode envenenar.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Tectonic Spray",
+    "Descrição": "Libera uma onda de energia terrestre que causa dano em área.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Summon Wolf",
+    "Descrição": "Invoca um lobo para lutar ao seu lado.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Deadly Spores",
+    "Descrição": "Dispara esporos venenosos em uma área, causando dano e podendo envenenar.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Earthquake",
+    "Descrição": "Provoca um terremoto que causa dano, derruba inimigos e altera o terreno.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Summon Earth Elemental",
+    "Descrição": "Invoca um elemental terrestre para lutar ao seu lado.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Geomancer",
+    "Titulo": "Summon Poison Slug",
+    "Descrição": "Invoca uma criatura venenosa para auxiliar no combate.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Avatar of Fire",
+    "Descrição": "Assume uma forma ligada ao fogo, recebendo efeitos e resistências relacionados ao elemento.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Burn My Eyes",
+    "Descrição": "Melhora a percepção e a capacidade de enxergar do alvo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Burning Touch",
+    "Descrição": "Causa dano de fogo a um inimigo próximo e pode incendiá-lo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Flare",
+    "Descrição": "Dispara uma pequena explosão de fogo contra um inimigo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Firefly",
+    "Descrição": "Cria uma trilha de fogo no terreno, causando dano a quem atravessá-la.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Self-Immolation",
+    "Descrição": "Envolve o conjurador em chamas, causando dano de fogo em área ao redor.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Wildfire",
+    "Descrição": "Aumenta a mobilidade do alvo por meio de um efeito de aceleração.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Explode",
+    "Descrição": "Faz um alvo explodir, causando dano de fogo em área.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Fire Absorption Shield",
+    "Descrição": "Concede proteção contra dano de fogo e efeitos de queimadura.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Fireball",
+    "Descrição": "Lança uma bola de fogo que explode ao atingir o alvo ou o terreno.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Purifying Fire",
+    "Descrição": "Remove determinados efeitos negativos e superfícies prejudiciais.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Smokescreen",
+    "Descrição": "Cria uma nuvem de fumaça que dificulta a visão.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Summon Fire Elemental",
+    "Descrição": "Invoca um elemental flamejante para lutar ao seu lado.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Immolation",
+    "Descrição": "Envolve o alvo em chamas, causando dano de fogo.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Infectious Flame",
+    "Descrição": "Aplica fogo que pode se espalhar entre inimigos próximos.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Pyrokinetic",
+    "Titulo": "Meteor Shower",
+    "Descrição": "Invoca diversos meteoros que causam grande dano de fogo em uma área.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Avatar of Frost",
+    "Descrição": "Assume uma forma ligada ao frio, recebendo efeitos e resistências relacionados ao gelo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Freezing Touch",
+    "Descrição": "Congela um inimigo próximo, impedindo suas ações temporariamente.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Rain",
+    "Descrição": "Molha o campo de batalha, apaga incêndios e prepara inimigos para efeitos elétricos ou de congelamento.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Regeneration",
+    "Descrição": "Restaura vitalidade do alvo ao longo de alguns turnos.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Slow Current",
+    "Descrição": "Reduz a velocidade de movimento do inimigo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Cleansing Water",
+    "Descrição": "Remove vários efeitos negativos de um aliado.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Ice Shard",
+    "Descrição": "Dispara um projétil de gelo que causa dano e pode congelar alvos resfriados.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Ice Wall",
+    "Descrição": "Cria uma barreira de gelo que bloqueia caminhos e pode congelar inimigos.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Mass Slow",
+    "Descrição": "Aplica lentidão em vários inimigos.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Summon Ice Elemental",
+    "Descrição": "Invoca um elemental de gelo para lutar ao seu lado.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Water Absorption Shield",
+    "Descrição": "Concede proteção contra dano de água e efeitos de congelamento.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Water of Life",
+    "Descrição": "Aumenta temporariamente a constituição do conjurador.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Hail Attack",
+    "Descrição": "Invoca uma chuva intensa de gelo que causa dano em uma área.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Mass Healing",
+    "Descrição": "Restaura a vitalidade de vários aliados.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Mass Disease",
+    "Descrição": "Espalha doença entre vários inimigos, reduzindo sua eficácia.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Hydrosophist",
+    "Titulo": "Winterblast",
+    "Descrição": "Libera uma poderosa onda de frio que causa dano e pode congelar inimigos.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Decaying Touch",
+    "Descrição": "Aplica decomposição ao alvo, fazendo com que efeitos de cura possam causar dano.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Oath of Desecration",
+    "Descrição": "Aumenta o dano causado pelo alvo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Lower Resistances",
+    "Descrição": "Diminui as resistências elementais do inimigo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Malediction",
+    "Descrição": "Aplica uma maldição que prejudica o desempenho do inimigo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Summon Undead Warrior",
+    "Descrição": "Invoca um guerreiro morto-vivo para lutar ao seu lado.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Vampiric Touch",
+    "Descrição": "Causa dano e absorve parte da vitalidade do inimigo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Destroy Summon",
+    "Descrição": "Elimina uma criatura invocada.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Drain Willpower",
+    "Descrição": "Reduz a resistência mental do inimigo.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Mute",
+    "Descrição": "Impede o alvo de utilizar habilidades mágicas por tempo limitado.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Rapture",
+    "Descrição": "Encanta um inimigo, fazendo-o lutar temporariamente ao seu lado.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Summon Armoured Undead Decapitator",
+    "Descrição": "Invoca um guerreiro morto-vivo fortemente armado.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Death Punch",
+    "Descrição": "Desfere um poderoso ataque mágico de morte contra o inimigo.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Invulnerability",
+    "Descrição": "Torna o alvo temporariamente imune a dano.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Horrific Scream",
+    "Descrição": "Aterroriza inimigos próximos, podendo fazê-los fugir.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Resurrect",
+    "Descrição": "Traz um aliado morto de volta à vida.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Witchcraft",
+    "Titulo": "Soulsap",
+    "Descrição": "Enfraquece inimigos ao drenar sua energia vital.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Battering Ram",
+    "Descrição": "Avança em linha reta, causando dano e podendo derrubar inimigos.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Crushing Fist",
+    "Descrição": "Ataca um inimigo com força, causando dano e podendo derrubá-lo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Cure Wounds",
+    "Descrição": "Restaura a vitalidade de um aliado.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Divine Light",
+    "Descrição": "Emite uma luz que prejudica inimigos próximos e pode reduzir atributos.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Helping Hand",
+    "Descrição": "Remove determinados efeitos negativos de um aliado.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Encourage",
+    "Descrição": "Aumenta temporariamente atributos dos aliados próximos.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Melee Defensive Stance",
+    "Descrição": "Aumenta a defesa em troca de menor capacidade ofensiva.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Melee Power Stance",
+    "Descrição": "Aumenta o dano corpo a corpo, com penalidade defensiva.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Barbed Wire",
+    "Descrição": "Cria uma área perigosa que prejudica o movimento e causa dano.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Crippling Blow",
+    "Descrição": "Causa dano corpo a corpo e pode incapacitar o movimento do inimigo.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Elemental Tortoise",
+    "Descrição": "Concede proteção elemental ao personagem.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Rage",
+    "Descrição": "Aumenta o potencial ofensivo do alvo, favorecendo ataques críticos.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Taunt",
+    "Descrição": "Força inimigos próximos a concentrarem seus ataques no usuário.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Whirlwind",
+    "Descrição": "Gira com a arma, atingindo inimigos ao redor.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Flurry",
+    "Descrição": "Executa uma sequência rápida de ataques contra um alvo.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Man-at-Arms",
+    "Titulo": "Shackles of Pain",
+    "Descrição": "Vincula um inimigo ao conjurador, fazendo-o compartilhar parte do dano recebido.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Doctor",
+    "Descrição": "Remove diversos estados negativos de um aliado.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "First Aid",
+    "Descrição": "Cura ferimentos e remove efeitos como sangramento ou incapacitação.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Ranged Precision Stance",
+    "Descrição": "Aumenta a precisão de ataques com arco ou besta.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Ranged Power Stance",
+    "Descrição": "Aumenta o dano com arco ou besta, reduzindo a precisão.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Ricochet",
+    "Descrição": "Dispara uma flecha que ricocheteia entre inimigos.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Treat Poisoning",
+    "Descrição": "Remove o estado envenenado de um aliado.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Splintered Arrow",
+    "Descrição": "Dispara uma flecha que se fragmenta e atinge uma área.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Absorb the Elements",
+    "Descrição": "Concede resistência a diferentes tipos de dano elemental.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Barrage",
+    "Descrição": "Dispara várias flechas contra inimigos em uma linha.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Farseer",
+    "Descrição": "Aumenta o alcance de visão do personagem.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Infect",
+    "Descrição": "Aplica doença ao inimigo, reduzindo sua eficácia.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Survivor's Karma",
+    "Descrição": "Aumenta temporariamente a sorte do alvo e de aliados próximos.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Vampiric Arrow",
+    "Descrição": "Causa dano e recupera vitalidade para o usuário.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Arrow Spray",
+    "Descrição": "Dispara uma grande quantidade de flechas em uma ampla área.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Rain of Arrows",
+    "Descrição": "Faz flechas caírem sobre uma área, atingindo diversos inimigos.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Expert Marksman",
+    "Titulo": "Shrapnel Scatter",
+    "Descrição": "Dispara projéteis que se espalham e causam dano em área.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Adrenaline",
+    "Descrição": "Concede pontos de ação imediatamente, cobrando parte deles no turno seguinte.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Fast Track",
+    "Descrição": "Aumenta temporariamente a velocidade de movimento.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Trip",
+    "Descrição": "Ataca as pernas do inimigo, podendo derrubá-lo.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Lacerate",
+    "Descrição": "Causa dano cortante e pode provocar sangramento.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Precise Incision",
+    "Descrição": "Executa um ataque preciso com adaga.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Venomous Strike",
+    "Descrição": "Envenena a arma ou o ataque, causando dano adicional de veneno.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Winged Feet",
+    "Descrição": "Permite atravessar superfícies perigosas com maior segurança.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Walk in Shadows",
+    "Descrição": "Torna o personagem furtivo ou invisível por um período.",
+    "NivelHabilidade": 1,
+    "NivelPersonagem": 0,
+    "Valor": 150
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Become Air",
+    "Descrição": "Reduz o dano físico recebido temporariamente.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Cloak and Dagger",
+    "Descrição": "Teletransporta o personagem para uma posição próxima.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Daggers Drawn",
+    "Descrição": "Executa ataques rápidos com adagas.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Eye Gouge",
+    "Descrição": "Ataca os olhos do inimigo, podendo cegá-lo.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Wind-Up Toy",
+    "Descrição": "Invoca um pequeno dispositivo explosivo para atacar inimigos.",
+    "NivelHabilidade": 2,
+    "NivelPersonagem": 0,
+    "Valor": 350
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Coup De Grace",
+    "Descrição": "Executa um ataque devastador contra um alvo vulnerável.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Crawling Infestation",
+    "Descrição": "Invoca criaturas que atacam ou prejudicam os inimigos.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  },
+  {
+    "Tipo": "Scoundrel",
+    "Titulo": "Shadow Step",
+    "Descrição": "Move-se rapidamente para outra posição por meio das sombras.",
+    "NivelHabilidade": 4,
+    "NivelPersonagem": 0,
+    "Valor": 700
+  }
+]

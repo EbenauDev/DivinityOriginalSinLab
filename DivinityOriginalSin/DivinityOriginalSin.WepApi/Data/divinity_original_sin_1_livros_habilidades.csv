@@ -1,0 +1,129 @@
+﻿Escola (EN);Escola (PT);Livro / Habilidade (EN);Livro / Habilidade (PT);Categoria;Nível da habilidade exigido;Nível mínimo do personagem;Descrição;Valor médio (Gold) - estimativa
+Aerotheurge;Aeroturgia;Avatar of Storms;Avatar das Tempestades;Novice;1;1 (varia por habilidade);Assume uma forma ligada ao ar, recebendo efeitos defensivos e resistência relacionados ao elemento.;150
+Aerotheurge;Aeroturgia;Bitter Cold;Frio Intenso;Novice;1;1 (varia por habilidade);Resfria o alvo, aplicando o estado Resfriado e facilitando efeitos de congelamento.;150
+Aerotheurge;Aeroturgia;Blitz Bolt;Raio Fulminante;Novice;1;1 (varia por habilidade);Dispara um raio elétrico que causa dano e pode atordoar o alvo.;150
+Aerotheurge;Aeroturgia;Shocking Touch;Toque Eletrizante;Novice;1;1 (varia por habilidade);Eletrocuta um inimigo próximo, com chance elevada de atordoá-lo.;150
+Aerotheurge;Aeroturgia;Teleportation;Teletransporte;Novice;1;1 (varia por habilidade);Move um personagem ou objeto para outro ponto do campo de batalha, podendo causar dano na queda.;150
+Aerotheurge;Aeroturgia;Thunder Jump;Salto Trovejante;Novice;1;1 (varia por habilidade);Salta para uma área e libera energia elétrica, causando dano aos inimigos próximos.;150
+Aerotheurge;Aeroturgia;Wind of Change;Vento da Mudança;Novice;1;1 (varia por habilidade);Remove determinados efeitos negativos do personagem.;150
+Aerotheurge;Aeroturgia;Air Absorption Shield;Escudo de Absorção do Ar;Adept;2;7 (estimativa por faixa);Concede proteção contra dano de ar e efeitos elétricos.;350
+Aerotheurge;Aeroturgia;Headvice;Dor de Cabeça;Adept;2;7 (estimativa por faixa);Causa dano mágico e pode cegar o inimigo.;350
+Aerotheurge;Aeroturgia;Invisibility;Invisibilidade;Adept;2;7 (estimativa por faixa);"Torna o conjurador invisível temporariamente; atacar ou conjurar pode encerrar o efeito.";350
+Aerotheurge;Aeroturgia;Summon Air Elemental;Invocar Elemental do Ar;Adept;2;7 (estimativa por faixa);Invoca um elemental do ar para lutar ao seu lado.;350
+Aerotheurge;Aeroturgia;Tornado;Tornado;Adept;2;7 (estimativa por faixa);Cria um tornado que remove superfícies e perigos do campo de batalha.;350
+Aerotheurge;Aeroturgia;Chain Lightning;Relâmpago em Cadeia;Master;4;13 (estimativa por faixa);Dispara eletricidade que salta entre vários inimigos, causando dano e podendo atordoá-los.;700
+Aerotheurge;Aeroturgia;Make Invisible;Tornar Invisível;Master;4;13 (estimativa por faixa);Concede invisibilidade a um aliado por tempo limitado.;700
+Aerotheurge;Aeroturgia;Netherswap;Troca Dimensional;Master;4;13 (estimativa por faixa);Troca a posição de dois personagens no campo de batalha.;700
+Aerotheurge;Aeroturgia;Storm;Tempestade;Master;4;13 (estimativa por faixa);Invoca uma tempestade elétrica que atinge inimigos e pode atordoá-los.;700
+Geomancer;Geomancia;Avatar of Poison;Avatar do Veneno;Novice;1;1 (varia por habilidade);Assume uma forma venenosa, obtendo efeitos relacionados a veneno.;150
+Geomancer;Geomancia;Bless;Bênção;Novice;1;1 (varia por habilidade);Abençoa um alvo, melhorando sua eficácia em combate.;150
+Geomancer;Geomancia;Boulder Bash;Arremesso de Rocha;Novice;1;1 (varia por habilidade);Arremessa uma rocha contra uma área, causando dano e podendo derrubar inimigos.;150
+Geomancer;Geomancia;Fortify;Fortificar;Novice;1;1 (varia por habilidade);Concede armadura mágica/proteção ao alvo.;150
+Geomancer;Geomancia;Midnight Oil;Óleo da Meia-Noite;Novice;1;1 (varia por habilidade);Espalha óleo pelo terreno, dificultando o movimento e criando oportunidades para incêndios.;150
+Geomancer;Geomancia;Summon Spider;Invocar Aranha;Novice;1;1 (varia por habilidade);Invoca uma aranha para auxiliar no combate.;150
+Geomancer;Geomancia;Petrifying Touch;Toque Petrificante;Adept;2;7 (estimativa por faixa);Petrifica um inimigo próximo, impedindo suas ações temporariamente.;350
+Geomancer;Geomancia;Earth Absorption Shield;Escudo de Absorção da Terra;Adept;2;7 (estimativa por faixa);Concede proteção contra dano terrestre e veneno.;350
+Geomancer;Geomancia;Blessed Earth;Terra Abençoada;Adept;2;7 (estimativa por faixa);Abençoa aliados próximos, melhorando seu desempenho.;350
+Geomancer;Geomancia;Magical Poison Dart;Dardo de Veneno Mágico;Adept;2;7 (estimativa por faixa);Dispara um projétil venenoso que causa dano e pode envenenar.;350
+Geomancer;Geomancia;Tectonic Spray;Explosão Tectônica;Adept;2;7 (estimativa por faixa);Libera uma onda de energia terrestre que causa dano em área.;350
+Geomancer;Geomancia;Summon Wolf;Invocar Lobo;Adept;2;7 (estimativa por faixa);Invoca um lobo para lutar ao seu lado.;350
+Geomancer;Geomancia;Deadly Spores;Esporos Mortais;Master;4;13 (estimativa por faixa);Dispara esporos venenosos em uma área, causando dano e podendo envenenar.;700
+Geomancer;Geomancia;Earthquake;Terremoto;Master;4;13 (estimativa por faixa);Provoca um terremoto que causa dano, derruba inimigos e altera o terreno.;700
+Geomancer;Geomancia;Summon Earth Elemental;Invocar Elemental da Terra;Master;4;13 (estimativa por faixa);Invoca um elemental terrestre para lutar ao seu lado.;700
+Geomancer;Geomancia;Summon Poison Slug;Invocar Lesma Venenosa;Master;4;13 (estimativa por faixa);Invoca uma criatura venenosa para auxiliar no combate.;700
+Pyrokinetic;Pirocinese;Avatar of Fire;Avatar do Fogo;Novice;1;1 (varia por habilidade);Assume uma forma ligada ao fogo, recebendo efeitos e resistências relacionados ao elemento.;150
+Pyrokinetic;Pirocinese;Burn My Eyes;Olhos em Chamas;Novice;1;1 (varia por habilidade);Melhora a percepção e a capacidade de enxergar do alvo.;150
+Pyrokinetic;Pirocinese;Burning Touch;Toque Flamejante;Novice;1;1 (varia por habilidade);Causa dano de fogo a um inimigo próximo e pode incendiá-lo.;150
+Pyrokinetic;Pirocinese;Flare;Clarão;Novice;1;1 (varia por habilidade);Dispara uma pequena explosão de fogo contra um inimigo.;150
+Pyrokinetic;Pirocinese;Firefly;Vaga-lume;Novice;1;1 (varia por habilidade);Cria uma trilha de fogo no terreno, causando dano a quem atravessá-la.;150
+Pyrokinetic;Pirocinese;Self-Immolation;Autoimolação;Novice;1;1 (varia por habilidade);Envolve o conjurador em chamas, causando dano de fogo em área ao redor.;150
+Pyrokinetic;Pirocinese;Wildfire;Fogo Selvagem;Novice;1;1 (varia por habilidade);Aumenta a mobilidade do alvo por meio de um efeito de aceleração.;150
+Pyrokinetic;Pirocinese;Explode;Explodir;Adept;2;7 (estimativa por faixa);Faz um alvo explodir, causando dano de fogo em área.;350
+Pyrokinetic;Pirocinese;Fire Absorption Shield;Escudo de Absorção do Fogo;Adept;2;7 (estimativa por faixa);Concede proteção contra dano de fogo e efeitos de queimadura.;350
+Pyrokinetic;Pirocinese;Fireball;Bola de Fogo;Adept;2;7 (estimativa por faixa);Lança uma bola de fogo que explode ao atingir o alvo ou o terreno.;350
+Pyrokinetic;Pirocinese;Purifying Fire;Fogo Purificador;Adept;2;7 (estimativa por faixa);Remove determinados efeitos negativos e superfícies prejudiciais.;350
+Pyrokinetic;Pirocinese;Smokescreen;Cortina de Fumaça;Adept;2;7 (estimativa por faixa);Cria uma nuvem de fumaça que dificulta a visão.;350
+Pyrokinetic;Pirocinese;Summon Fire Elemental;Invocar Elemental do Fogo;Adept;2;7 (estimativa por faixa);Invoca um elemental flamejante para lutar ao seu lado.;350
+Pyrokinetic;Pirocinese;Immolation;Imolação;Master;4;13 (estimativa por faixa);Envolve o alvo em chamas, causando dano de fogo.;700
+Pyrokinetic;Pirocinese;Infectious Flame;Chama Infecciosa;Master;4;13 (estimativa por faixa);Aplica fogo que pode se espalhar entre inimigos próximos.;700
+Pyrokinetic;Pirocinese;Meteor Shower;Chuva de Meteoros;Master;4;13 (estimativa por faixa);Invoca diversos meteoros que causam grande dano de fogo em uma área.;700
+Hydrosophist;Hidrosofia;Avatar of Frost;Avatar do Gelo;Novice;1;1 (varia por habilidade);Assume uma forma ligada ao frio, recebendo efeitos e resistências relacionados ao gelo.;150
+Hydrosophist;Hidrosofia;Freezing Touch;Toque Congelante;Novice;1;1 (varia por habilidade);Congela um inimigo próximo, impedindo suas ações temporariamente.;150
+Hydrosophist;Hidrosofia;Rain;Chuva;Novice;1;1 (varia por habilidade);Molha o campo de batalha, apaga incêndios e prepara inimigos para efeitos elétricos ou de congelamento.;150
+Hydrosophist;Hidrosofia;Regeneration;Regeneração;Novice;1;1 (varia por habilidade);Restaura vitalidade do alvo ao longo de alguns turnos.;150
+Hydrosophist;Hidrosofia;Slow Current;Corrente Lenta;Novice;1;1 (varia por habilidade);Reduz a velocidade de movimento do inimigo.;150
+Hydrosophist;Hidrosofia;Cleansing Water;Água Purificadora;Adept;2;7 (estimativa por faixa);Remove vários efeitos negativos de um aliado.;350
+Hydrosophist;Hidrosofia;Ice Shard;Estilhaço de Gelo;Adept;2;7 (estimativa por faixa);Dispara um projétil de gelo que causa dano e pode congelar alvos resfriados.;350
+Hydrosophist;Hidrosofia;Ice Wall;Parede de Gelo;Adept;2;7 (estimativa por faixa);Cria uma barreira de gelo que bloqueia caminhos e pode congelar inimigos.;350
+Hydrosophist;Hidrosofia;Mass Slow;Lentidão em Massa;Adept;2;7 (estimativa por faixa);Aplica lentidão em vários inimigos.;350
+Hydrosophist;Hidrosofia;Summon Ice Elemental;Invocar Elemental do Gelo;Adept;2;7 (estimativa por faixa);Invoca um elemental de gelo para lutar ao seu lado.;350
+Hydrosophist;Hidrosofia;Water Absorption Shield;Escudo de Absorção da Água;Adept;2;7 (estimativa por faixa);Concede proteção contra dano de água e efeitos de congelamento.;350
+Hydrosophist;Hidrosofia;Water of Life;Água da Vida;Adept;2;7 (estimativa por faixa);Aumenta temporariamente a constituição do conjurador.;350
+Hydrosophist;Hidrosofia;Hail Attack;Ataque de Granizo;Master;4;13 (estimativa por faixa);Invoca uma chuva intensa de gelo que causa dano em uma área.;700
+Hydrosophist;Hidrosofia;Mass Healing;Cura em Massa;Master;4;13 (estimativa por faixa);Restaura a vitalidade de vários aliados.;700
+Hydrosophist;Hidrosofia;Mass Disease;Doença em Massa;Master;4;13 (estimativa por faixa);Espalha doença entre vários inimigos, reduzindo sua eficácia.;700
+Hydrosophist;Hidrosofia;Winterblast;Explosão Invernal;Master;4;13 (estimativa por faixa);Libera uma poderosa onda de frio que causa dano e pode congelar inimigos.;700
+Witchcraft;Bruxaria;Decaying Touch;Toque Decompositor;Novice;1;1 (varia por habilidade);Aplica decomposição ao alvo, fazendo com que efeitos de cura possam causar dano.;150
+Witchcraft;Bruxaria;Oath of Desecration;Juramento de Profanação;Novice;1;1 (varia por habilidade);Aumenta o dano causado pelo alvo.;150
+Witchcraft;Bruxaria;Lower Resistances;Reduzir Resistências;Novice;1;1 (varia por habilidade);Diminui as resistências elementais do inimigo.;150
+Witchcraft;Bruxaria;Malediction;Maldição;Novice;1;1 (varia por habilidade);Aplica uma maldição que prejudica o desempenho do inimigo.;150
+Witchcraft;Bruxaria;Summon Undead Warrior;Invocar Guerreiro Morto-Vivo;Novice;1;1 (varia por habilidade);Invoca um guerreiro morto-vivo para lutar ao seu lado.;150
+Witchcraft;Bruxaria;Vampiric Touch;Toque Vampírico;Novice;1;1 (varia por habilidade);Causa dano e absorve parte da vitalidade do inimigo.;150
+Witchcraft;Bruxaria;Destroy Summon;Destruir Invocação;Adept;2;7 (estimativa por faixa);Elimina uma criatura invocada.;350
+Witchcraft;Bruxaria;Drain Willpower;Drenar Força de Vontade;Adept;2;7 (estimativa por faixa);Reduz a resistência mental do inimigo.;350
+Witchcraft;Bruxaria;Mute;Silenciar;Adept;2;7 (estimativa por faixa);Impede o alvo de utilizar habilidades mágicas por tempo limitado.;350
+Witchcraft;Bruxaria;Rapture;Êxtase;Adept;2;7 (estimativa por faixa);Encanta um inimigo, fazendo-o lutar temporariamente ao seu lado.;350
+Witchcraft;Bruxaria;Summon Armoured Undead Decapitator;Invocar Decapitador Morto-Vivo Blindado;Adept;2;7 (estimativa por faixa);Invoca um guerreiro morto-vivo fortemente armado.;350
+Witchcraft;Bruxaria;Death Punch;Soco da Morte;Master;4;13 (estimativa por faixa);Desfere um poderoso ataque mágico de morte contra o inimigo.;700
+Witchcraft;Bruxaria;Invulnerability;Invulnerabilidade;Master;4;13 (estimativa por faixa);Torna o alvo temporariamente imune a dano.;700
+Witchcraft;Bruxaria;Horrific Scream;Grito Horripilante;Master;4;13 (estimativa por faixa);Aterroriza inimigos próximos, podendo fazê-los fugir.;700
+Witchcraft;Bruxaria;Resurrect;Ressuscitar;Master;4;13 (estimativa por faixa);Traz um aliado morto de volta à vida.;700
+Witchcraft;Bruxaria;Soulsap;Drenar Alma;Master;4;13 (estimativa por faixa);Enfraquece inimigos ao drenar sua energia vital.;700
+Man-at-Arms;Homem de Armas;Battering Ram;Aríete;Novice;1;1 (varia por habilidade);Avança em linha reta, causando dano e podendo derrubar inimigos.;150
+Man-at-Arms;Homem de Armas;Crushing Fist;Punho Esmagador;Novice;1;1 (varia por habilidade);Ataca um inimigo com força, causando dano e podendo derrubá-lo.;150
+Man-at-Arms;Homem de Armas;Cure Wounds;Curar Ferimentos;Novice;1;1 (varia por habilidade);Restaura a vitalidade de um aliado.;150
+Man-at-Arms;Homem de Armas;Divine Light;Luz Divina;Novice;1;1 (varia por habilidade);Emite uma luz que prejudica inimigos próximos e pode reduzir atributos.;150
+Man-at-Arms;Homem de Armas;Helping Hand;Mão Amiga;Novice;1;1 (varia por habilidade);Remove determinados efeitos negativos de um aliado.;150
+Man-at-Arms;Homem de Armas;Encourage;Encorajar;Novice;1;1 (varia por habilidade);Aumenta temporariamente atributos dos aliados próximos.;150
+Man-at-Arms;Homem de Armas;Melee Defensive Stance;Postura Defensiva Corpo a Corpo;Novice;1;1 (varia por habilidade);Aumenta a defesa em troca de menor capacidade ofensiva.;150
+Man-at-Arms;Homem de Armas;Melee Power Stance;Postura de Poder Corpo a Corpo;Novice;1;1 (varia por habilidade);Aumenta o dano corpo a corpo, com penalidade defensiva.;150
+Man-at-Arms;Homem de Armas;Barbed Wire;Arame Farpado;Adept;2;7 (estimativa por faixa);Cria uma área perigosa que prejudica o movimento e causa dano.;350
+Man-at-Arms;Homem de Armas;Crippling Blow;Golpe Aleijante;Adept;2;7 (estimativa por faixa);Causa dano corpo a corpo e pode incapacitar o movimento do inimigo.;350
+Man-at-Arms;Homem de Armas;Elemental Tortoise;Tartaruga Elemental;Adept;2;7 (estimativa por faixa);Concede proteção elemental ao personagem.;350
+Man-at-Arms;Homem de Armas;Rage;Fúria;Adept;2;7 (estimativa por faixa);Aumenta o potencial ofensivo do alvo, favorecendo ataques críticos.;350
+Man-at-Arms;Homem de Armas;Taunt;Provocar;Adept;2;7 (estimativa por faixa);Força inimigos próximos a concentrarem seus ataques no usuário.;350
+Man-at-Arms;Homem de Armas;Whirlwind;Redemoinho;Adept;2;7 (estimativa por faixa);Gira com a arma, atingindo inimigos ao redor.;350
+Man-at-Arms;Homem de Armas;Flurry;Rajada de Golpes;Master;4;13 (estimativa por faixa);Executa uma sequência rápida de ataques contra um alvo.;700
+Man-at-Arms;Homem de Armas;Shackles of Pain;Grilhões da Dor;Master;4;13 (estimativa por faixa);Vincula um inimigo ao conjurador, fazendo-o compartilhar parte do dano recebido.;700
+Expert Marksman;Pontaria Perfeita;Doctor;Doutor;Novice;1;1 (varia por habilidade);Remove diversos estados negativos de um aliado.;150
+Expert Marksman;Pontaria Perfeita;First Aid;Primeiros Socorros;Novice;1;1 (varia por habilidade);Cura ferimentos e remove efeitos como sangramento ou incapacitação.;150
+Expert Marksman;Pontaria Perfeita;Ranged Precision Stance;Postura de Precisão à Distância;Novice;1;1 (varia por habilidade);Aumenta a precisão de ataques com arco ou besta.;150
+Expert Marksman;Pontaria Perfeita;Ranged Power Stance;Postura de Poder à Distância;Novice;1;1 (varia por habilidade);Aumenta o dano com arco ou besta, reduzindo a precisão.;150
+Expert Marksman;Pontaria Perfeita;Ricochet;Ricochete;Novice;1;1 (varia por habilidade);Dispara uma flecha que ricocheteia entre inimigos.;150
+Expert Marksman;Pontaria Perfeita;Treat Poisoning;Tratar Envenenamento;Novice;1;1 (varia por habilidade);Remove o estado envenenado de um aliado.;150
+Expert Marksman;Pontaria Perfeita;Splintered Arrow;Flecha Estilhaçada;Novice;1;1 (varia por habilidade);Dispara uma flecha que se fragmenta e atinge uma área.;150
+Expert Marksman;Pontaria Perfeita;Absorb the Elements;Absorver os Elementos;Adept;2;7 (estimativa por faixa);Concede resistência a diferentes tipos de dano elemental.;350
+Expert Marksman;Pontaria Perfeita;Barrage;Rajada de Flechas;Adept;2;7 (estimativa por faixa);Dispara várias flechas contra inimigos em uma linha.;350
+Expert Marksman;Pontaria Perfeita;Farseer;Visão Distante;Adept;2;7 (estimativa por faixa);Aumenta o alcance de visão do personagem.;350
+Expert Marksman;Pontaria Perfeita;Infect;Infectar;Adept;2;7 (estimativa por faixa);Aplica doença ao inimigo, reduzindo sua eficácia.;350
+Expert Marksman;Pontaria Perfeita;Survivor's Karma;Carma do Sobrevivente;Adept;2;7 (estimativa por faixa);Aumenta temporariamente a sorte do alvo e de aliados próximos.;350
+Expert Marksman;Pontaria Perfeita;Vampiric Arrow;Flecha Vampírica;Adept;2;7 (estimativa por faixa);Causa dano e recupera vitalidade para o usuário.;350
+Expert Marksman;Pontaria Perfeita;Arrow Spray;Chuva de Flechas;Master;4;13 (estimativa por faixa);Dispara uma grande quantidade de flechas em uma ampla área.;700
+Expert Marksman;Pontaria Perfeita;Rain of Arrows;Chuva de Flechas;Master;4;13 (estimativa por faixa);Faz flechas caírem sobre uma área, atingindo diversos inimigos.;700
+Expert Marksman;Pontaria Perfeita;Shrapnel Scatter;Dispersão de Estilhaços;Master;4;13 (estimativa por faixa);Dispara projéteis que se espalham e causam dano em área.;700
+Scoundrel;Patife;Adrenaline;Adrenalina;Novice;1;1 (varia por habilidade);Concede pontos de ação imediatamente, cobrando parte deles no turno seguinte.;150
+Scoundrel;Patife;Fast Track;Aceleração;Novice;1;1 (varia por habilidade);Aumenta temporariamente a velocidade de movimento.;150
+Scoundrel;Patife;Trip;Rasteira;Novice;1;1 (varia por habilidade);Ataca as pernas do inimigo, podendo derrubá-lo.;150
+Scoundrel;Patife;Lacerate;Lacerar;Novice;1;1 (varia por habilidade);Causa dano cortante e pode provocar sangramento.;150
+Scoundrel;Patife;Precise Incision;Incisão Precisa;Novice;1;1 (varia por habilidade);Executa um ataque preciso com adaga.;150
+Scoundrel;Patife;Venomous Strike;Golpe Venenoso;Novice;1;1 (varia por habilidade);Envenena a arma ou o ataque, causando dano adicional de veneno.;150
+Scoundrel;Patife;Winged Feet;Pés Alados;Novice;1;1 (varia por habilidade);Permite atravessar superfícies perigosas com maior segurança.;150
+Scoundrel;Patife;Walk in Shadows;Caminhar nas Sombras;Novice;1;1 (varia por habilidade);Torna o personagem furtivo ou invisível por um período.;150
+Scoundrel;Patife;Become Air;Tornar-se Ar;Adept;2;7 (estimativa por faixa);Reduz o dano físico recebido temporariamente.;350
+Scoundrel;Patife;Cloak and Dagger;Manto e Adaga;Adept;2;7 (estimativa por faixa);Teletransporta o personagem para uma posição próxima.;350
+Scoundrel;Patife;Daggers Drawn;Adagas Desembainhadas;Adept;2;7 (estimativa por faixa);Executa ataques rápidos com adagas.;350
+Scoundrel;Patife;Eye Gouge;Arrancar Olhos;Adept;2;7 (estimativa por faixa);Ataca os olhos do inimigo, podendo cegá-lo.;350
+Scoundrel;Patife;Wind-Up Toy;Brinquedo de Corda;Adept;2;7 (estimativa por faixa);Invoca um pequeno dispositivo explosivo para atacar inimigos.;350
+Scoundrel;Patife;Coup De Grace;Golpe de Misericórdia;Master;4;13 (estimativa por faixa);Executa um ataque devastador contra um alvo vulnerável.;700
+Scoundrel;Patife;Crawling Infestation;Infestação Rastejante;Master;4;13 (estimativa por faixa);Invoca criaturas que atacam ou prejudicam os inimigos.;700
+Scoundrel;Patife;Shadow Step;Passo das Sombras;Master;4;13 (estimativa por faixa);Move-se rapidamente para outra posição por meio das sombras.;700
