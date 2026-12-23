@@ -19,6 +19,12 @@ namespace DivinityOriginalSin.WepApi.Infra.EntityFrameworkMaps
             builder.Property(b => b.Peso).HasPrecision(18, 2).IsRequired();
 
             builder.Property(b => b.Excluido).HasColumnType("bit").HasDefaultValue(false);
+
+
+            builder.HasOne(i => i.Imagem)
+               .WithMany()
+               .HasForeignKey(i => i.ImagemId)
+               .OnDelete(DeleteBehavior.SetNull);
         }
     }
 }

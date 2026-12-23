@@ -18,13 +18,19 @@ namespace DivinityOriginalSin.WepApi.Infra.EntityFrameworkMaps
 
             builder.Property(b => b.NivelExigido).HasColumnType("int").IsRequired();
 
-            // Correção: declara explicitamente a coluna FK EscolaId para manter consistência com as demais
-            // propriedades mapeadas e com o relacionamento declarado em EscolaMap (antes era inferida apenas pelo EF Core).
             builder.Property(b => b.EscolaId).IsRequired().HasColumnType("int");
 
             builder.Property(b => b.CriadoEm).IsRequired().HasColumnType("datetime2");
 
             builder.Property(b => b.Excluido).HasColumnType("bit").HasDefaultValue(false);
+
+            builder.HasOne(i => i.Imagem)
+             .WithMany()                                  
+             .HasForeignKey(i => i.ImagemId)              
+             .OnDelete(DeleteBehavior.SetNull);
+
+
+            builder.Property(b => b.EscolaId).IsRequired();
         }
     }
 }

@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-using DivinityOriginalSin.WepApi.Infra.Repositorios;
-using DivinityOriginalSin.WepApi.Dominio.Servicos;
+using DivinityOriginalSin.WepApi.Infra.Repositories;
+using DivinityOriginalSin.WepApi.Dominio.Services;
 using DivinityOriginalSin.WepApi.Dominio.Entidades;
 using DivinityOriginalSin.WepApi.Infra;
 using DivinityOriginalSin.WepApi.Infra.Swagger;
@@ -21,16 +21,20 @@ namespace DivinityOriginalSin.WepApi
             });
 
             // Injeção de dependência dos repositórios (Scoped: uma instância por request)
-            builder.Services.AddScoped<IEscolaRepositorio, EscolaRepositorio>();
-            builder.Services.AddScoped<ILivroHabilidadeRepositorio, LivroHabilidadeRepositorio>();
-            builder.Services.AddScoped<IPergaminhoHabilidadeRepositorio, PergaminhoHabilidadeRepositorio>();
-            builder.Services.AddScoped<IPocaoRepositorio, PocaoRepositorio>();
+            builder.Services.AddScoped<IEscolaRepository, EscolaRepository>();
+            builder.Services.AddScoped<ILivroHabilidadeRepository, LivroHabilidadeRepository>();
+            builder.Services.AddScoped<IPergaminhoHabilidadeRepository, PergaminhoHabilidadeRepository>();
+            builder.Services.AddScoped<IPocaoRepository, PocaoRepository>();
+            builder.Services.AddScoped<IPersonagemRepository, PersonagemRepository>();
+            builder.Services.AddScoped<IImagemRepository, ImagemRepository>();
 
             // Injeção de dependência dos serviços (Scoped: uma instância por request)
-            builder.Services.AddScoped<IEscolaServico, EscolaServico>();
-            builder.Services.AddScoped<ILivroHabilidadeServico, LivroHabilidadeServico>();
-            builder.Services.AddScoped<IPergaminhoHabilidadeServico, PergaminhoHabilidadeServico>();
-            builder.Services.AddScoped<IPocaoServico, PocaoServico>();
+            builder.Services.AddScoped<IEscolaService, EscolaService>();
+            builder.Services.AddScoped<ILivroHabilidadeService, LivroHabilidadeService>();
+            builder.Services.AddScoped<IPergaminhoHabilidadeService, PergaminhoHabilidadeService>();
+            builder.Services.AddScoped<IPocaoService, PocaoService>();
+            builder.Services.AddScoped<IPersonagemService, PersonagemService>();
+            builder.Services.AddScoped<IImagemService, ImagemService>();
 
 
 

@@ -1,6 +1,5 @@
 ﻿using DivinityOriginalSin.WepApi.Aplicacao.Models;
-using DivinityOriginalSin.WepApi.Dominio.Entidades;
-using DivinityOriginalSin.WepApi.Dominio.Servicos;
+using DivinityOriginalSin.WepApi.Dominio.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace DivinityOriginalSin.WepApi.Controllers
@@ -9,16 +8,16 @@ namespace DivinityOriginalSin.WepApi.Controllers
     [ApiController]
     public class EscolaController : ControllerBase
     {
-        private readonly IEscolaServico _escolaServico;
-        public EscolaController(IEscolaServico escolaServico)
+        private readonly IEscolaService _escolaService;
+        public EscolaController(IEscolaService escolaService)
         {
-            _escolaServico = escolaServico;
+            _escolaService = escolaService;
         }
 
         [HttpGet("ListarTodas")]
         public async Task<IActionResult> ListarTodas()
         {
-            if (await _escolaServico.ObterTodasAsEscolas() is var resultado && resultado.EhFalha)
+            if (await _escolaService.ObterTodasAsEscolas() is var resultado && resultado.EhFalha)
             {
                 return BadRequest(resultado.Falha);
             }
@@ -29,7 +28,7 @@ namespace DivinityOriginalSin.WepApi.Controllers
         [HttpPost("Cadastrar")]
         public async Task<IActionResult> CadastrarNovaEscola([FromBody] EscolaModel escola)
         {
-            if (await _escolaServico.NovaEscolaAsync(escola) is var resultado && resultado.EhFalha)
+            if (await _escolaService.NovaEscolaAsync(escola) is var resultado && resultado.EhFalha)
             {
                 return BadRequest(resultado.Falha);
             }
@@ -39,7 +38,7 @@ namespace DivinityOriginalSin.WepApi.Controllers
         [HttpPut("Atualizar")]
         public async Task<IActionResult> AtualizarEscola([FromBody] EscolaModel escola)
         {
-            if (await _escolaServico.AtualizarEscolaAsync(escola) is var resultado && resultado.EhFalha)
+            if (await _escolaService.AtualizarEscolaAsync(escola) is var resultado && resultado.EhFalha)
             {
                 return BadRequest(resultado.Falha);
             }
@@ -49,7 +48,7 @@ namespace DivinityOriginalSin.WepApi.Controllers
         [HttpPatch("{escolaId}/Remover")]
         public async Task<IActionResult> RemoverEscolha([FromRoute] int escolaId)
         {
-            if (await _escolaServico.RemoverEscolaAsync(escolaId) is var resultado && resultado.EhFalha)
+            if (await _escolaService.RemoverEscolaAsync(escolaId) is var resultado && resultado.EhFalha)
             {
                 return BadRequest(resultado.Falha);
             }

@@ -23,6 +23,15 @@ namespace DivinityOriginalSin.WepApi.Infra.EntityFrameworkMaps
             builder.Property(b => b.CriadoEm).IsRequired().HasColumnType("datetime2");
 
             builder.Property(b => b.Excluido).HasColumnType("bit").HasDefaultValue(false);
+
+            builder.HasOne(i => i.Imagem)
+               .WithMany()
+               .HasForeignKey(i => i.ImagemId)
+               .OnDelete(DeleteBehavior.SetNull);
+
+
+
+            builder.Property(b => b.EscolaId).IsRequired();
         }
     }
 }

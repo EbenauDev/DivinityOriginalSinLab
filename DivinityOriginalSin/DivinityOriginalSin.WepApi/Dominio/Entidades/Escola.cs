@@ -9,18 +9,17 @@ public class Escola : Entity
         Titulo = titulo;
         Descricao = descricao;
         CriadoEm = DateTime.Now;
-        Excluido = false;
     }
 
-
+    public int? ImagemId { get; private set; }
     public string Titulo { get; private set; } = string.Empty;
     public string Descricao { get; private set; } = string.Empty;
-    public DateTime CriadoEm { get; private set; }
 
     public List<LivroHabilidade> LivrosDeHabilidade { get; private set; } = new();
     public List<PergaminhoHabilidade> PergaminhosDeHabilidade { get; private set; } = new();
 
-    public bool Excluido { get; private set; } = false;
+    public Imagem? Imagem { get; private set; }
+
 
 
     public static Escola Nova(string titulo, string descricao)
@@ -32,12 +31,6 @@ public class Escola : Entity
     {
         Titulo = titulo;
         Descricao = descricao;
-        return this;
-    }
-
-    public Escola Excluir()
-    {
-        Excluido = true;
         return this;
     }
 }

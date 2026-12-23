@@ -18,17 +18,12 @@ namespace DivinityOriginalSin.WepApi.Infra.EntityFrameworkMaps
 
             builder.Property(b => b.Excluido).HasColumnType("bit").HasDefaultValue(false);
 
+            builder.HasOne(i => i.Imagem)
+              .WithMany()
+              .HasForeignKey(i => i.ImagemId)
+              .OnDelete(DeleteBehavior.SetNull);
 
-
-            builder.HasMany(e => e.LivrosDeHabilidade)
-              .WithOne(l => l.Escola)
-              .HasForeignKey(l => l.EscolaId)
-              .OnDelete(DeleteBehavior.Cascade);
-
-            builder.HasMany(e => e.PergaminhosDeHabilidade)
-              .WithOne(l => l.Escola)
-              .HasForeignKey(l => l.EscolaId)
-              .OnDelete(DeleteBehavior.Cascade);
+            builder.HasIndex(i => i.ImagemId);
         }
     }
 }
