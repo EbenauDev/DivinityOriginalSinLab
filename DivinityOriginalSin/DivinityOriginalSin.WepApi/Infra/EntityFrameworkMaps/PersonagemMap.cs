@@ -1,44 +1,36 @@
-﻿using DivinityOriginalSin.WepApi.Dominio.Entidades;
+using System;
+using DivinityOriginalSin.WepApi.Dominio.Personagem;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
-namespace DivinityOriginalSin.WepApi.Infra.EntityFrameworkMaps
+namespace DivinityOriginalSin.WepApi.Infra.EntityFrameworkMaps;
+
+public class PersonagemMap : IEntityTypeConfiguration<Personagem>
 {
-    public class PersonagemMap : IEntityTypeConfiguration<Personagem>
+    public void Configure(EntityTypeBuilder<Personagem> builder)
     {
-        public void Configure(EntityTypeBuilder<Personagem> builder)
-        {
-            builder.Property(b => b.Id);
+        builder.ToTable("Personagem");
 
-            builder.Property(b => b.Nome).IsRequired().HasColumnType("varchar(200)");
+        builder.HasKey(p => p.Id);
 
-            builder.Property(b => b.Descricao).IsRequired().HasColumnType("varchar(500)");
+        builder.Property(p => p.Nome).IsRequired().HasColumnType("varchar(100)");
 
-            builder.Property(b => b.Valor).HasColumnType("int").IsRequired();
+        builder.Property(p => p.Nivel).IsRequired();
 
-            builder.Property(b => b.Valor).HasColumnType("int").IsRequired();
+        builder.Property(p => p.Atitude).IsRequired();
 
-            builder.Property(b => b.Atitude).HasColumnType("int").IsRequired();
+        builder.Property(p => p.Gold).IsRequired();
 
-            builder.Property(b => b.Nivel).HasColumnType("int").IsRequired();
+        builder.HasOne(p => p.Atributos)
+            .WithOne()
+            .HasForeignKey<AtributosPersonagem>(a => a.PersonagemId)
+            .IsRequired();
 
-            builder.Property(b => b.CriadoEm).IsRequired().HasColumnType("datetime2");
-
-            builder.Property(b => b.Excluido).HasColumnType("bit").HasDefaultValue(false);
-
-            builder.Property(b => b.NivelPrivilegio).HasConversion(new EnumToStringConverter<ENivelPrivilegio>()).IsRequired();
+        builder.HasOne(p => p.Foto)
+            .WithOne()
+            .HasForeignKey<FotoPersonagem>(f => f.PersonagemId);
 
 
-            builder.HasOne(i => i.Imagem)
-               .WithOne()
-               .OnDelete(DeleteBehavior.Cascade);
 
-            builder.HasOne(i => i.Inventario)
-                .WithOne()
-                .HasForeignKey<Inventario>(i => i.PersonagemId)
-                .OnDelete(DeleteBehavior.Cascade);
-
-        }
     }
 }
